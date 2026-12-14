@@ -8,13 +8,13 @@ Cellar is an iPhone app for keeping track of a wine cellar, made by guptalabs. T
 
 Your wines, bottles, tasting notes, ratings, label photos, prices and purchase dates are stored on your iPhone. So are the app's diagnostic log, App health reports, usage counts, safety backups and settings. We have no server and no account, and we can't see any of it.
 
-Your iPhone's own backup (iCloud Backup or a computer) includes the app's data, as it does for any app. Your Gemini key is kept in the iPhone's Keychain on this iPhone only, and isn't in backups.
+Your iPhone's own backup (iCloud Backup or a computer) includes the app's data, as it does for any app. Your Gemini key is kept in the iPhone's Keychain for this iPhone only: an encrypted backup holds it, but it never moves to another phone.
 
 ## iCloud sync and sharing (Apple)
 
-iCloud sync is off until you turn it on in Settings. When it's on, your wines, tasting notes, bottle history and label photos are kept in your own private iCloud database, so they are the same on your iPhones and iPads. Wines, notes and history are end-to-end encrypted. Label photos are encrypted by iCloud, but not end-to-end. Apple's [privacy policy](https://www.apple.com/legal/privacy/) covers iCloud. We can't read your iCloud data.
+iCloud sync is off until you turn it on in Settings. When it's on, your wines (with what you paid, when you bought them and their barcodes), tasting notes, bottle history and label photos are kept in your own private iCloud database, so they are the same on your iPhones and iPads. Wines, notes and history are end-to-end encrypted. Label photos are encrypted by iCloud, but not end-to-end. Apple's [privacy policy](https://www.apple.com/legal/privacy/) covers iCloud. We can't read your iCloud data.
 
-If you share your cellar, the people you invite see the same wines, label photos, bottle history and tasting notes, with your name on your notes, and can change the wines. If someone leaves or you remove them, the copy on their phone stays with them. If you join someone else's cellar, the same applies to you.
+If you share your cellar, the people you invite see the same wines (with what you paid), label photos, bottle history and tasting notes, with your name on your notes, and can change the wines. If someone leaves or you remove them, the copy on their phone stays with them. If you join someone else's cellar, the same applies to you.
 
 ## Features that send data to an outside service
 
@@ -24,12 +24,12 @@ Each of these sends data only when you use the feature.
 
 AI features use Google's Gemini API with your own free key from Google AI Studio, so requests are made under your Google account. While AI is off, nothing is sent, except your key when you save or check it. With AI on:
 
-- **Open tonight** sends up to 8 wines you could open (name, vintage, style, grapes, region, drinking window, bottles left, your stars, your last quick taps, and the occasion and food tags you gave it), your taste summary, the occasion and food you picked, and anything you typed or dictated to ask, as you wrote it, up to 300 characters.
+- **Open tonight** sends up to 8 wines you could open (name, vintage, style, grapes, region, drinking window, bottles left, your stars, your last quick taps, and the occasion and food tags you gave it), your taste summary, the occasion and food you picked, the year, and anything you typed or dictated to ask, as you wrote it, up to 300 characters, with whether you want a lighter or fuller wine and for how many people, as read from it.
 - **Is this a good buy?** sends up to 40 lines of text read from your photo of a label or shelf tag, the shelf price and your taste summary. Never the photo itself.
 - **New to try** sends your taste summary, a price range worked out from what you usually pay (never what you paid for any bottle), and the names of up to 8 favourite wines, up to 60 wines in your cellar (everyone's in a shared cellar), the wines on screen and up to 30 wines you skipped.
 - **Scan label** sends one photo of the label you scan, made smaller, and up to 40 lines of text read from it.
 
-Your taste summary is how many notes you've rated, your average stars, the producers, grapes, regions and styles you rate highest and lowest, and the quick taps that go with your best ratings. Gemini is never sent the text of your tasting notes, your name or the names of people you share with (unless you type them when you ask Open tonight), what you paid or when, other photos, barcodes, your location, or the diagnostic log.
+Your taste summary is how many notes you've rated, your average stars, the producers, grapes, regions and styles you rate highest and lowest, and the quick taps that go with your best ratings. Gemini is never sent the text of your tasting notes, your name or the names of people you share with (unless you type them when you ask Open tonight), what you paid or when, other photos, barcodes you scan, your location, or the diagnostic log. (Text read from a photo can include numbers printed on a label or tag.)
 
 The free tier of Gemini is governed by Google's [Gemini API terms](https://ai.google.dev/gemini-api/terms) and [privacy policy](https://policies.google.com/privacy). Google may use what is sent to improve its products, and people at Google may read it, so don't type anything private when you ask Open tonight. The app's Settings > What Google gets lists all of this, feature by feature.
 
@@ -41,9 +41,13 @@ On iOS 26 or later, Open tonight can have Apple's on-device model write its reas
 
 When you scan a barcode, its number is looked up in [Open Food Facts](https://world.openfoodfacts.org/privacy), then in [UPCitemdb](https://www.upcitemdb.com/privacy) if needed. Like any website, they see your IP address and keep request logs, as their privacy policies say. Nothing else is sent.
 
-### Reviews and scores
+### Reviews and scores, and Find prices
 
-When you tap Vivino, Wine-Searcher, CellarTracker or Google on a wine's page, the wine's producer, name and vintage open that site's search in Safari or its app. Only the site you tap gets them, and its own privacy policy applies.
+When you tap Vivino, Wine-Searcher, CellarTracker or Google on a wine's page, the wine's producer, name and vintage open that site's search in Safari or its app.
+
+When you tap a shop under Find prices in Buy next or New to try (Wine-Searcher, Whole Foods, Costco or Total Wine), the wine's producer and name (or, for a wine without a name of its own, its producer, up to two grapes and region) open that shop's search in Safari or the shop's app. Costco's search also gets the main grape and the style, Wine-Searcher's one-vintage search gets the vintage, and Wine-Searcher gets whether your iPhone's region is the US, to show US prices.
+
+Only the site or shop you tap gets them, and its own privacy policy applies.
 
 ## Permissions
 
@@ -51,7 +55,7 @@ Cellar asks for the camera when you first scan a label, barcode or shelf tag, or
 
 ## What we don't do
 
-No ads, no analytics or tracking, no data brokers, and no selling or sharing of your information. Crash reports reach us only through Apple, and only if you chose to share analytics with app developers in iOS Settings > Privacy & Security > Analytics & Improvements.
+No ads, no analytics or tracking, no data brokers, and no selling or sharing of your information. Crash reports reach us only through Apple: from the App Store version only if you chose to share analytics with app developers in iOS Settings > Privacy & Security > Analytics & Improvements, and from TestFlight beta versions through TestFlight.
 
 ## Deleting your data
 
