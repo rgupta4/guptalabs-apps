@@ -60,9 +60,9 @@ No ads, no analytics or tracking, no data brokers, and no selling or sharing of 
 ## Deleting your data
 
 - **Your cellar:** Settings > Delete all wines. The safety backups made before it stay on the iPhone for at least 30 days, so you can undo it; to remove them sooner, use Erase everything (below). Clear the diagnostic log in Settings > Diagnostic log > Clear log.
-- **Your Gemini key:** Settings > AI recommendations > Remove key. Do this before deleting the app, because iOS can keep Keychain items after an app is deleted.
+- **Your Gemini key:** Settings > AI recommendations > Remove key. iOS can keep Keychain items after an app is deleted, so remove the key first; if you didn't, Cellar removes the old key the first time it opens after being installed again.
 - **Your iCloud data:** turn off sync, then in iOS Settings > [your name] > iCloud > Manage Account Storage > Cellar, delete the data. People you shared with keep their copies.
-- **Everything on this iPhone at once:** Settings > Erase everything on this iPhone removes your wines, notes, safety backups, the diagnostic log, App health reports, your Gemini key and your settings. It doesn't touch iCloud or your other devices. If you're in someone else's shared cellar, leave it first. Deleting the app also removes everything but the Gemini key.
+- **Everything on this iPhone at once:** Settings > Erase everything on this iPhone removes your wines, notes, safety backups, the diagnostic log, App health reports, your Gemini key and your settings. It doesn't touch iCloud or your other devices. If you're in someone else's shared cellar, leave it first. Deleting the app also removes everything on the phone but the Gemini key (see above).
 - **What Google, Open Food Facts or UPCitemdb keep:** ask them, under their privacy policies above.
 
 ## Children
