@@ -1,6 +1,6 @@
 # Cellar privacy policy
 
-Effective December 14, 2026.
+Effective December 22, 2026.
 
 Cellar is an iPhone app for keeping track of a wine cellar, made by guptalabs. This policy says what Cellar does with your information. In short: your cellar lives on your iPhone and, if you turn on iCloud sync, in your own iCloud. Nothing is sent to us. Some features send what they need to an outside service when you use them, and this page lists each one.
 
@@ -32,10 +32,6 @@ AI features use Google's Gemini API with your own free key from Google AI Studio
 Your taste summary is how many notes you've rated, your average stars, the producers, grapes, regions and styles you rate highest and lowest, and the quick taps that go with your best ratings. Gemini is never sent the text of your tasting notes, your name or the names of people you share with (unless you type them when you ask Open tonight), what you paid or when, other photos, barcodes you scan, your location, or the diagnostic log. (Text read from a photo can include numbers printed on a label or tag.)
 
 The free tier of Gemini is governed by Google's [Gemini API terms](https://ai.google.dev/gemini-api/terms) and [privacy policy](https://policies.google.com/privacy). Google may use what is sent to improve its products, and people at Google may read it, so don't type anything private when you ask Open tonight. The app's Settings > What Google gets lists all of this, feature by feature.
-
-### Apple Intelligence
-
-On iOS 26 or later, Open tonight can have Apple's on-device model write its reasons. It runs on your iPhone and sends nothing anywhere. You can turn it off in Settings.
 
 ### Barcode lookups (Open Food Facts, UPCitemdb)
 
