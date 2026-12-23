@@ -59,9 +59,9 @@ This never includes your wines, tasting notes, ratings, prices, photos, barcodes
 
 The random numbers aren't linked to your name or any account. Advertising identifiers, ad personalisation and data sharing with Google's other products are turned off, and none of this is used for ads or to track you across apps and websites.
 
-Google stores this for us, and may process it outside your country, under its [Firebase privacy terms](https://firebase.google.com/support/privacy) and [privacy policy](https://policies.google.com/privacy). Usage tied to a random number is kept for 2 months and crash reports for 90 days. Totals that point to no one are kept longer.
+Google stores this for us, and may process it outside your country, under its [Firebase privacy terms](https://firebase.google.com/support/privacy) and [privacy policy](https://policies.google.com/privacy). Usage tied to a random number is kept for 2 months and crash reports for 90 days. Totals that point to no one are kept longer. Google sets no end date for the installation number itself, one of the random numbers above.
 
-Turning sharing off stops it at once and deletes reports not sent yet. The random numbers are removed from your iPhone by the next time you open Cellar, so if you agree again you get new ones. Cellar also asks Google to delete the installation number it holds, which needs an internet connection at that moment. What was already sent goes when its time above is up.
+Turning sharing off stops it at once and deletes reports not sent yet. The random numbers are removed from your iPhone by the next time you open Cellar, so if you agree again you get new ones. What was already sent goes when its time above is up. The old installation number stays with Google, but nothing on your iPhone uses it any more.
 
 ## Permissions
 
