@@ -47,7 +47,7 @@ Only the site or shop you tap gets them, and its own privacy policy applies.
 
 ## Sharing crashes and usage (off until you agree)
 
-After a few days of use, Cellar asks once whether you want to share crash reports and basic usage counts with us, to help find problems and see which features are used. Until you agree, nothing is collected or sent for this, and Cellar works the same if you don't. You can change your answer at any time in Settings > Share crashes and usage. The choice is for one iPhone.
+After a few days of use, Cellar asks once whether you want to share crash reports and basic usage counts with us, to help find problems and see which features are used. Until you agree, nothing is collected or sent for this, and Cellar works the same if you don't. You can change your answer at any time in Settings > Share crashes and usage. The choice isn't synced to your other devices, but an iPhone set up from this one's backup keeps it.
 
 If you agree, we use Google Firebase (Analytics and Crashlytics) to receive:
 
@@ -76,7 +76,7 @@ No ads, no tracking, no data brokers, and no selling of your information. Usage 
 - **Your cellar:** Settings > Delete all wines. The safety backups made before it stay on the iPhone for at least 30 days, so you can undo it; to remove them sooner, use Erase everything (below). Clear the diagnostic log in Settings > Diagnostic log > Clear log.
 - **Your Gemini key:** Settings > AI recommendations > Remove key. iOS can keep Keychain items after an app is deleted, so remove the key first; if you didn't, Cellar removes the old key the first time it opens after being installed again.
 - **Your iCloud data:** turn off sync, then in iOS Settings > [your name] > iCloud > Manage Account Storage > Cellar, delete the data. People you shared with keep their copies.
-- **Everything on this iPhone at once:** Settings > Erase everything on this iPhone removes your wines, notes, safety backups, the diagnostic log, App health reports, your Gemini key and your settings, and turns off sharing crashes and usage. It doesn't touch iCloud or your other devices. If you're in someone else's shared cellar, leave it first. Deleting the app also removes everything on the phone but the Gemini key (see above).
+- **Everything on this iPhone at once:** Settings > Erase everything on this iPhone removes your wines, notes, safety backups, the diagnostic log, App health reports, your Gemini key and your settings, and turns off sharing crashes and usage. It doesn't touch iCloud or your other devices. If you're in someone else's shared cellar, leave it first. Deleting the app also removes everything on the phone but the Gemini key (see above) and, if you were sharing crashes and usage, Firebase's installation number. To remove that too, turn sharing off and open Cellar once more before you delete it. Otherwise Cellar removes it when it is first opened after being installed again.
 - **Crash and usage reports:** Settings > Share crashes and usage, turned off, stops them and removes the random numbers from your iPhone. Those numbers are the only thing that tells your reports from others, and we can't look them up by name.
 - **What Google, Open Food Facts or UPCitemdb keep:** ask them, under their privacy policies above.
 
