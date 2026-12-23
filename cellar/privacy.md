@@ -51,7 +51,7 @@ After a few days of use, Cellar asks once whether you want to share crash report
 
 If you agree, we use Google Firebase (Analytics and Crashlytics) to receive:
 
-- **What Cellar reports:** that a wine was added and how (typed, from a label or from a barcode); that Gemini was asked and whether it worked, failed or reached its daily limit; and once a day, how long Cellar takes to open, how often it hung and the most memory it used.
+- **What Cellar reports:** that you added wine, a new one or more of one you have, and how (typed, from a label or from a barcode); that Gemini was asked and whether it worked, failed or reached its daily limit; and once a day, how long Cellar takes to open, how often it hung and the most memory it used.
 - **What Google Firebase adds:** when Cellar is first opened, used and updated, and for how long; the app version, iPhone model, iOS version and language; your country or region, worked out from your internet address; and random numbers that tell one installed copy of Cellar from another.
 - **Crash reports:** where in the app's code it stopped, the error, the app version, iPhone model, iOS version, language and region, how the screen was turned, whether Cellar was on screen, and the usage reports just before the crash, with a random number.
 
