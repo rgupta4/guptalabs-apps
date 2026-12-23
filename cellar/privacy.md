@@ -53,7 +53,7 @@ If you agree, we use Google Firebase (Analytics and Crashlytics) to receive:
 
 - **What Cellar reports:** that a wine was added and how (typed, from a label or from a barcode); that Gemini was asked and whether it worked, failed or reached its daily limit; and once a day, how long Cellar takes to open, how often it hung and the most memory it used.
 - **What Google Firebase adds:** when Cellar is first opened, used and updated, and for how long; the app version, iPhone model, iOS version and language; your country or region, worked out from your internet address; and random numbers that tell one installed copy of Cellar from another.
-- **Crash reports:** where in the app's code it stopped, the error, the app version, iPhone model and iOS version, with a random number.
+- **Crash reports:** where in the app's code it stopped, the error, the app version, iPhone model, iOS version, language and region, how the screen was turned, whether Cellar was on screen, and the usage reports just before the crash, with a random number.
 
 This never includes your wines, tasting notes, ratings, prices, photos, barcodes, your name, your Apple Account, your Gemini key, what you type or ask Gemini, or the diagnostic log. Cellar adds none of your data to a crash report. The error message iOS itself writes goes with it, and in rare cases such a message can quote a word the app was handling.
 
@@ -61,7 +61,7 @@ The random numbers aren't linked to your name or any account. Advertising identi
 
 Google stores this for us, and may process it outside your country, under its [Firebase privacy terms](https://firebase.google.com/support/privacy) and [privacy policy](https://policies.google.com/privacy). Usage tied to a random number is kept for 2 months and crash reports for 90 days. Totals that point to no one are kept longer.
 
-Turning sharing off stops it at once, deletes reports not sent yet, resets the random usage number and asks Google to delete the installation number (this last step needs an internet connection). What was already sent goes when its time above is up.
+Turning sharing off stops it at once and deletes reports not sent yet. The random numbers are removed from your iPhone by the next time you open Cellar, so if you agree again you get new ones. Cellar also asks Google to delete the installation number it holds, which needs an internet connection at that moment. What was already sent goes when its time above is up.
 
 ## Permissions
 
@@ -77,7 +77,7 @@ No ads, no tracking, no data brokers, and no selling of your information. Usage 
 - **Your Gemini key:** Settings > AI recommendations > Remove key. iOS can keep Keychain items after an app is deleted, so remove the key first; if you didn't, Cellar removes the old key the first time it opens after being installed again.
 - **Your iCloud data:** turn off sync, then in iOS Settings > [your name] > iCloud > Manage Account Storage > Cellar, delete the data. People you shared with keep their copies.
 - **Everything on this iPhone at once:** Settings > Erase everything on this iPhone removes your wines, notes, safety backups, the diagnostic log, App health reports, your Gemini key and your settings, and turns off sharing crashes and usage. It doesn't touch iCloud or your other devices. If you're in someone else's shared cellar, leave it first. Deleting the app also removes everything on the phone but the Gemini key (see above).
-- **Crash and usage reports:** Settings > Share crashes and usage, turned off, stops them and resets the random numbers. Those numbers are the only thing that tells your reports from others, and we can't look them up by name.
+- **Crash and usage reports:** Settings > Share crashes and usage, turned off, stops them and removes the random numbers from your iPhone. Those numbers are the only thing that tells your reports from others, and we can't look them up by name.
 - **What Google, Open Food Facts or UPCitemdb keep:** ask them, under their privacy policies above.
 
 ## Children
