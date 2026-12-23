@@ -61,7 +61,7 @@ The random numbers aren't linked to your name or any account. Advertising identi
 
 Google stores this for us, and may process it outside your country, under its [Firebase privacy terms](https://firebase.google.com/support/privacy) and [privacy policy](https://policies.google.com/privacy). Usage tied to a random number is kept for 2 months and crash reports for 90 days. Totals that point to no one are kept longer. Google sets no end date for the installation number itself, one of the random numbers above.
 
-Turning sharing off stops it at once and deletes reports not sent yet. The random numbers are removed from your iPhone by the next time you open Cellar, so if you agree again you get new ones. What was already sent goes when its time above is up. The old installation number stays with Google, but nothing on your iPhone uses it any more.
+Turning sharing off stops it at once and deletes reports not sent yet. Until Cellar is next closed, Firebase may still download its own settings from Google; no usage or crash report is sent with that. The random numbers are removed from your iPhone by the next time you open Cellar, so if you agree again you get new ones. What was already sent goes when its time above is up. The old installation number stays with Google, but nothing on your iPhone uses it any more.
 
 ## Permissions
 
