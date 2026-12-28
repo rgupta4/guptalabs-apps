@@ -6,7 +6,7 @@ Cellar is an iPhone app for keeping track of a wine cellar, made by guptalabs. T
 
 ## What stays on your iPhone
 
-Your wines, bottles, tasting notes, ratings, label photos, prices and purchase dates are stored on your iPhone. So are the app's diagnostic log, App health reports, usage counts, safety backups and settings. We have no server and no account, and we can't see any of it.
+Your wines, bottles, tasting notes, ratings, label photos, prices and purchase dates are stored on your iPhone. So are the app's diagnostic log, App health reports, usage counts, safety backups and settings. The Drink soon reminder, if you turn it on, is a notification your iPhone makes itself; no server sends it. We have no server and no account, and we can't see any of it.
 
 Your iPhone's own backup (iCloud Backup or a computer) includes the app's data, as it does for any app. Your Gemini key is kept in the iPhone's Keychain for this iPhone only: an encrypted backup holds it, but it never moves to another phone.
 
@@ -47,7 +47,7 @@ Only the site or shop you tap gets them, and its own privacy policy applies.
 
 ## Permissions
 
-Cellar asks for the camera when you first scan a label, barcode or shelf tag, or take a label photo. Photos you choose come through Apple's photo picker, which gives the app only the photo you pick. Cellar doesn't ask for your location, contacts, microphone or any other permission.
+Cellar asks for the camera when you first scan a label, barcode or shelf tag, or take a label photo. Photos you choose come through Apple's photo picker, which gives the app only the photo you pick. If you turn on the Drink soon reminder, Cellar asks to send notifications. It sends one a year, naming wines from your cellar, which can show on your Lock Screen; iOS Settings > Notifications > Cellar controls that. Cellar doesn't ask for your location, contacts, microphone or any other permission.
 
 ## What we don't do
 
